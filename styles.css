@@ -1,0 +1,139 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  color: white;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 60px 30px;
+}
+
+.container {
+  width: 100%;
+  max-width: 900px;
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(10px);
+  border-radius: 24px;
+  padding: 60px;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.4);
+}
+
+.container h1 {
+  display: flex;
+  align-items: center;
+  font-size: 48px;
+  font-weight: 600;
+  margin-bottom: 40px;
+  gap: 16px;
+}
+
+.container h1 img {
+  width: 50px;
+}
+
+.container button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #00c6ff, #0072ff);
+  color: white;
+  font-weight: 500;
+  font-size: 20px;
+  border: none;
+  border-radius: 60px;
+  padding: 18px 36px;
+  margin: 30px 0;
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
+}
+
+.container button img {
+  width: 26px;
+  margin-right: 12px;
+}
+
+.container button:hover {
+  transform: scale(1.05);
+  background: linear-gradient(135deg, #0072ff, #00c6ff);
+}
+
+.note-wrapper {
+  position: relative;
+  width: 100%;
+  margin-top: 24px;
+}
+
+.input-box {
+  width: 100%;
+  min-height: 200px;
+  background: #ffffff15;
+  color: white;
+  padding: 24px;
+  font-size: 20px;
+  line-height: 1.6;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 18px;
+  outline: none;
+  transition: border 0.3s;
+}
+
+.input-box:focus {
+  border: 1px solid #00c6ff;
+}
+
+.input-box:empty:before {
+  content: attr(data-placeholder);
+  color: #ccc;
+}
+
+.delete-icon {
+  width: 28px;
+  position: absolute;
+  bottom: 20px;
+  right: 20px;
+  cursor: pointer;
+  opacity: 0.8;
+  transition: transform 0.2s ease-in-out;
+}
+
+.delete-icon:hover {
+  transform: scale(1.2);
+}
+
+@media (max-width: 768px) {
+  .container {
+    padding: 30px 20px;
+  }
+
+  .container h1 {
+    font-size: 32px;
+  }
+
+  .container h1 img {
+    width: 36px;
+  }
+
+  .container button {
+    font-size: 16px;
+    padding: 14px 28px;
+  }
+
+  .input-box {
+    min-height: 160px;
+    font-size: 16px;
+    padding: 20px;
+  }
+
+  .delete-icon {
+    width: 24px;
+    bottom: 16px;
+    right: 16px;
+  }
+}
